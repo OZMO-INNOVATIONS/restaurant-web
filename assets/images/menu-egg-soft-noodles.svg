@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="1000" height="750">
+  <defs>
+    <linearGradient id="linenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EDE4D5"/>
+      <stop offset="60%" stop-color="#DFD2BE"/>
+      <stop offset="100%" stop-color="#CAB69A"/>
+    </linearGradient>
+    <filter id="linenGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.06"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1000" height="750" fill="url(#linenGrad)"/>
+  <circle cx="500" cy="375" r="225" fill="none" stroke="rgba(127,98,52,0.22)" stroke-width="1.2"/>
+  <circle cx="500" cy="375" r="185" fill="none" stroke="rgba(127,98,52,0.14)" stroke-width="1"/>
+  <rect width="1000" height="750" filter="url(#linenGrain)"/>
+  <text x="500" y="382" text-anchor="middle" fill="rgba(26,23,19,0.52)" font-family="Georgia, serif" font-style="italic" font-size="26" letter-spacing="1.5">Prepared fresh to order</text>
+</svg>
